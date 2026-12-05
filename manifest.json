@@ -1,0 +1,7 @@
+{
+  "version": 2026120502,
+  "file": "extract.enc",
+  "sha256": "733e1d4304b23e640d729692f33d74c8a1719059845690cd1c23abe1404870cd",
+  "algorithm": "AES-256-GCM",
+  "encoding": "base64-iv-ciphertext"
+}
