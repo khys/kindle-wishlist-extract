@@ -1,7 +1,10 @@
 {
-  "version": 2026120502,
+  "version": 2026120604,
   "file": "extract.enc",
-  "sha256": "733e1d4304b23e640d729692f33d74c8a1719059845690cd1c23abe1404870cd",
+  "sha256": "599e7b119d0180361955f1e22a49e2ad8f738dcb4ffd0a238af85494e8865bde",
   "algorithm": "AES-256-GCM",
-  "encoding": "base64-iv-ciphertext"
+  "encoding": "base64-iv-ciphertext",
+  "minAppVersionCode": 15,
+  "minAppVersionName": "1.14",
+  "extractApiVersion": 1
 }
